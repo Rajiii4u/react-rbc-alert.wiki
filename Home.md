@@ -3,17 +3,18 @@ Welcome to the react-rbc-alert wiki!
 
 Installation
  Run the following command to install this package.
-
+<pre>
 If you use npm:
  npm install react-rbc-alert
 
 Or if you use Yarn:
  yarn add react-rbc-alert
+</pre>
 
 Usage
  Here is a example of react-rbc-alert being used in React with hooks:
 
-`import React, { useState } from "react";
+<pre>import React, { useState } from "react";
 import Alert from "react-rbc-alert";
 
 const App = () => {
@@ -32,7 +33,7 @@ const App = () => {
       />
     </div>
   );
-};`
+};</pre>
 
 API
 | Name            | Type       | Default | Description                                    |
